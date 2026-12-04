@@ -234,3 +234,12 @@ AI should accelerate understanding and repetitive work, not replace requirements
 ## A good next step
 
 Start with **Phase 1: document the system you already have**. We can turn your current architecture into a short service map and create the first realistic work item with clear acceptance criteria. Then we’ll add one capability at a time—Git, automated checks, safe deployment, alerting, and recovery exercises—so you understand the purpose of each step.
+
+----------------------------------------------------------------------------------------------------------------------------------------------------
+
+Just two points I need to clarify 
+1. I have already set up Jenkins, so you can understand and add that to our plan. I'll provide you with the job and deploy.sh file information. - What Jenkins is, how it works and our workflow, 
+2. me done everthing then me also do migration some tools for knowlage wihout downtime , example - jenkins to github action migration then any migrate to any free other tools , same i have setup everthing first in WSL only then i migrate in docker - so we complely prafome nececary activity and learned docker tool then we move to kubernets open sorce tool like mini kube or somthing which are work in WSL env .
+3. for docmants phase 1 is to good start but i need to inform you we need atrective website so we build our webiste with wesite creation site with ai free, my men focus is i need meaning full website, so i can learn meaning full things, so you not think like we prafom only lab demos , you think we are one new satrup company devops sre engineer who can do from screch. If you think our website and language are not important, so I am ok with major changes; we build a website from scratch but need meaningful. ok  
+
+------------------------------------------------------------------------------------------------------------------------------------------------------
